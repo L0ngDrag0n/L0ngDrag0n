@@ -24,7 +24,7 @@ Key work shown:
 - Responsive dashboard design
 - GitHub Actions CI
 
-Repository: `sentinel-flow`
+[Live demo](https://l0ngdrag0n.github.io/sentinel-flow/) / [Repository](https://github.com/L0ngDrag0n/sentinel-flow)
 
 ## Current Direction
 
